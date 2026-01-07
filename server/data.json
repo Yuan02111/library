@@ -1,0 +1,313 @@
+{
+  "users": [
+    {
+      "studentId": "202512001",
+      "password": "123456",
+      "name": "tom",
+      "createTime": "2026/1/7 08:33:59"
+    },
+    {
+      "id": "user-1767753683052",
+      "studentId": "202512002",
+      "password": "123456",
+      "name": "ken",
+      "createTime": "2026/1/7 10:41:23"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-1767751279224",
+      "status": "已爽约",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-10",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    },
+    {
+      "id": "res-1767751279224",
+      "status": "已取消",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-5",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    },
+    {
+      "id": "res-1767751314675",
+      "status": "已完成",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-15",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "2026/1/7 10:20:02",
+      "isLate": false
+    },
+    {
+      "id": "res-1767751850861",
+      "status": "已完成",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-2",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "note": "",
+      "signInTime": "2026/1/7 10:19:56",
+      "isLate": false
+    },
+    {
+      "id": "res-1767752660255",
+      "status": "已完成",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-9",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "2026/1/7 10:26:27",
+      "isLate": false
+    },
+    {
+      "id": "res-1767752828249",
+      "status": "已完成",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-1",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "2026/1/7 10:27:18",
+      "isLate": false
+    },
+    {
+      "id": "res-1767753075611",
+      "status": "已爽约",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-29",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    },
+    {
+      "id": "res-1767753944556",
+      "status": "已完成",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-30",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "2026/1/7 10:45:49",
+      "isLate": false
+    },
+    {
+      "id": "res-1767753997317",
+      "status": "待使用",
+      "studentId": "202512001",
+      "name": "tom",
+      "seatId": "seat-1",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    },
+    {
+      "id": "res-1767755112603",
+      "status": "已完成",
+      "studentId": "202512002",
+      "name": "ken",
+      "seatId": "seat-1",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "note": "",
+      "signInTime": "2026/1/7 11:05:16",
+      "isLate": false
+    },
+    {
+      "id": "res-1767755121813",
+      "status": "已爽约",
+      "studentId": "202512002",
+      "name": "ken",
+      "seatId": "seat-6",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "08:00",
+        "end": "10:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    },
+    {
+      "id": "res-1767755165353",
+      "status": "待使用",
+      "studentId": "202512002",
+      "name": "ken",
+      "seatId": "seat-5",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "16:00",
+        "end": "18:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    },
+    {
+      "id": "res-1767755170777",
+      "status": "已取消",
+      "studentId": "202512002",
+      "name": "ken",
+      "seatId": "seat-29",
+      "room": "自习室A",
+      "date": "2026/1/7",
+      "time": {
+        "start": "10:00",
+        "end": "12:00"
+      },
+      "note": "",
+      "signInTime": "",
+      "isLate": false
+    }
+  ],
+  "loginLogs": [
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:37:27"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:37:44"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:38:15"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:45:27"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:45:30"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:45:42"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:53:07"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 08:53:16"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 09:00:40"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 09:04:36"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 09:07:07"
+    },
+    {
+      "studentId": "202512001",
+      "loginTime": "2026/1/7 09:09:49"
+    },
+    {
+      "id": "log-1767753690188",
+      "studentId": "202512002",
+      "name": "ken",
+      "loginTime": "2026/1/7 10:41:30"
+    },
+    {
+      "id": "log-1767753745955",
+      "studentId": "202512001",
+      "name": "tom",
+      "loginTime": "2026/1/7 10:42:25"
+    },
+    {
+      "id": "log-1767753927700",
+      "studentId": "202512001",
+      "name": "tom",
+      "loginTime": "2026/1/7 10:45:27"
+    },
+    {
+      "id": "log-1767755105985",
+      "studentId": "202512002",
+      "name": "ken",
+      "loginTime": "2026/1/7 11:05:05"
+    },
+    {
+      "id": "log-1767755196892",
+      "studentId": "202512001",
+      "name": "tom",
+      "loginTime": "2026/1/7 11:06:36"
+    },
+    {
+      "id": "log-1767756371672",
+      "studentId": "202512001",
+      "name": "tom",
+      "loginTime": "2026/1/7 11:26:11"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "seat-reservation-system",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev", 
+    "dev:admin": "cd admin-page && npm run dev", 
+    "dev:server": "node server.js", 
+    "start": "node server.js", 
+    "build:frontend": "cd frontend && npm run build", 
+    "build:admin": "cd admin-page && npm run build" 
+  },
+  "dependencies": {
+    "express": "^4.18.2", 
+    "react": "^18.2.0",   
+    "react-dom": "^18.2.0"
+  }
+}

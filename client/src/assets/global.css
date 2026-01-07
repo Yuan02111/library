@@ -1,0 +1,130 @@
+/* src/assets/global.css - 粉紫色调全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+
+:root {
+  /* 粉紫主色调 */
+  --primary: #9d65c9;
+  --primary-light: #b887e0;
+  --primary-lighter: #f0e6f7;
+  --primary-dark: #7e4aa3;
+  
+  /* 辅助色 */
+  --secondary-pink: #e888b5;
+  --secondary-purple: #8a70b8;
+  --secondary-gray: #9489a8;
+  
+  /* 中性色 */
+  --text-main: #4a4063;
+  --text-secondary: #7b6d94;
+  --bg-main: #f9f7fb;
+  --bg-card: #ffffff;
+  --border: #ede7f3;
+  
+  /* 状态色 */
+  --success: #7bb36f;
+  --warning: #e8a87c;
+  --danger: #d867a8;
+  --info: #8a94f2;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* 通用按钮样式 */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  box-shadow: 0 4px 12px rgba(157, 101, 201, 0.3);
+}
+
+.btn-secondary {
+  background-color: var(--primary-lighter);
+  color: var(--text-main);
+}
+
+.btn-secondary:hover {
+  background-color: #e6d9f0;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* 通用输入框样式 */
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: white;
+  color: var(--text-main);
+  font-size: 14px;
+  transition: border 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(157, 101, 201, 0.1);
+}
+
+/* 通用卡片样式 */
+.card {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 12px rgba(157, 101, 201, 0.08);
+  padding: 20px;
+}
+
+/* 通用标题样式 */
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 16px;
+}
+
+/* 通用动画 */
+.fade-in {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+  .card {
+    padding: 16px;
+  }
+  
+  .btn {
+    padding: 8px 16px;
+  }
+}
